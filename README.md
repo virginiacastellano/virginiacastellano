@@ -48,7 +48,7 @@ Correr me enseña constancia; la psicología y la lectura me ayudan a conocerme 
 | Proyecto | De qué se trata |
 |---|---|
 | 🔐 [**Vault**](https://github.com/virginiacastellano/Vault) | Bóveda de ETH: reproduzco un ataque de *reentrancy* en un test y muestro cómo corregirlo |
-| 🪙 [**AdvancedToken**](https://github.com/virginiacastellano/AdvancedToken) | Token ERC-20 con congelamiento de cuentas, acuñación y quema, con tests en Foundry |
+| 💎 [**AdvancedToken**](https://github.com/virginiacastellano/AdvancedToken) | Token ERC-20 con congelamiento de cuentas, acuñación y quema, con tests en Foundry |
 | 🏠 **dApp inmobiliaria** *(en desarrollo)* | Compraventa en Ethereum con escribanos asignados al azar y de forma anónima, y el contrato sellado en la blockchain |
 
 ## 💼 Mi recorrido
