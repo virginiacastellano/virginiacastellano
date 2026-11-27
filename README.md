@@ -47,11 +47,11 @@ Correr me enseña constancia; la psicología y la lectura me ayudan a conocerme 
 
 | Proyecto | De qué se trata |
 |---|---|
+| 🏠 [**RentChain**](https://github.com/virginiacastellano/RentChain) ⭐ | Alquileres justos sin inmobiliaria: un escribano matriculado y anónimo valida el contrato y la garantía queda protegida en un contrato inteligente. App web funcional. Solidity, React, ethers y FastAPI |
+| 💬 [**SignalDesk AI**](https://github.com/virginiacastellano/SignalDesk-AI) | Atención por WhatsApp con IA para negocios: bot, contactos, workflows y analítica, multi-tenant. FastAPI, Celery, Redis y React |
+| 🌱 [**Uridium**](https://github.com/virginiacastellano/uridium-web3-staking-dapp) | dApp DeFi de staking: depositás tokens, recibís recompensas y retirás cuando quieras. Solidity, React y Web3.js |
 | 🔐 [**Vault**](https://github.com/virginiacastellano/Vault) | Bóveda de ETH: reproduzco un ataque de *reentrancy* en un test y muestro cómo corregirlo |
 | 💎 [**AdvancedToken**](https://github.com/virginiacastellano/AdvancedToken) | Token ERC-20 con congelamiento de cuentas, acuñación y quema, con tests en Foundry |
-| 🏠 [**RentChain**](https://github.com/virginiacastellano/RentChain) *(en desarrollo)* | Alquileres justos sin inmobiliaria: un escribano matriculado y anónimo valida el contrato y la garantía queda protegida en un contrato inteligente. Solidity, Hardhat y FastAPI |
-| 🌱 [**Uridium**](https://github.com/virginiacastellano/uridium-web3-staking-dapp) | dApp DeFi de staking: depositás tokens, recibís recompensas y retirás cuando quieras. Solidity, React y Web3.js |
-| 💬 [**SignalDesk AI**](https://github.com/virginiacastellano/SignalDesk-AI) | Atención por WhatsApp con IA para negocios: bot, contactos, workflows y analítica, multi-tenant. FastAPI, Celery, Redis y React |
 
 ## 💼 Mi recorrido
 
