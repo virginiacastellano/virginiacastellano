@@ -49,7 +49,8 @@ Correr me enseña constancia; la psicología y la lectura me ayudan a conocerme 
 |---|---|
 | 🔐 [**Vault**](https://github.com/virginiacastellano/Vault) | Bóveda de ETH: reproduzco un ataque de *reentrancy* en un test y muestro cómo corregirlo |
 | 💎 [**AdvancedToken**](https://github.com/virginiacastellano/AdvancedToken) | Token ERC-20 con congelamiento de cuentas, acuñación y quema, con tests en Foundry |
-| 🏠 **dApp inmobiliaria** *(en desarrollo)* | Compraventa en Ethereum con escribanos asignados al azar y de forma anónima, y el contrato sellado en la blockchain |
+| 🏠 **RentChain** *(en desarrollo)* | Alquileres sin inmobiliaria sobre Ethereum: el depósito queda en garantía en un contrato inteligente y un árbitro verificado resuelve las disputas. Solidity, Hardhat y FastAPI |
+| 🌱 [**Uridium**](https://github.com/virginiacastellano/uridium-web3-staking-dapp) | dApp DeFi de staking: depositás tokens, recibís recompensas y retirás cuando quieras. Solidity, React y Web3.js |
 
 ## 💼 Mi recorrido
 
